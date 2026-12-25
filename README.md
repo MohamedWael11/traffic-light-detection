@@ -2,6 +2,8 @@
 
 Detects traffic lights and their state from images, camera photos and videos using YOLOv8n.
 
+**Demo:** https://traffic-light-detection-f5nhstskhrxpxddpwleqbm.streamlit.app/.
+
 ## Run locally
     pip install -r requirements.txt
     streamlit run app.py
@@ -14,9 +16,6 @@ YOLOv8n, 640 px, 30% of the training data, up to 15 epochs.
 
 ## Results
 | Split | Precision | Recall | mAP50 | mAP50-95 |
-|---|---|---|---|---|
 | Validation | 0.621 | 0.299 | 0.311 | 0.189 |
 | Test | 0.626 | 0.332 | 0.336 | 0.208 |
 
-## Limitations
-Low recall: many lights are missed. Not for real driving decisions.
