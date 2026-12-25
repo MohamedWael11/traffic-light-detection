@@ -2,8 +2,6 @@
 
 Detects traffic lights and their state from images, camera photos and videos using YOLOv8n.
 
-**Demo:** add the deployed app link here (optional).
-
 ## Run locally
     pip install -r requirements.txt
     streamlit run app.py
@@ -12,7 +10,7 @@ Detects traffic lights and their state from images, camera photos and videos usi
 LISA Traffic Lights (Roboflow, version 2, CC BY 4.0), 14 classes.
 
 ## Training
-YOLOv8n, 640 px, 30% of the training data, up to 15 epochs (limited free GPU).
+YOLOv8n, 640 px, 30% of the training data, up to 15 epochs.
 
 ## Results
 | Split | Precision | Recall | mAP50 | mAP50-95 |
